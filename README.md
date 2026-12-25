@@ -1,7 +1,3 @@
-<p align="center">
-    <img alt="AI System Design - Learn how to design AI systems built on LLMs, RAG, and AI Agents step by step" src="https://github.com/amitshekhariitbhu/ai-system-design/blob/main/assets/banner.png">
-</p>
-
 # AI System Design
 
 **AI System Design - A complete guide to learn AI System Design step by step - from LLM inference, GPUs, KV Cache, and caching to RAG, Vector Databases, AI Agents, MCP, Multi-Agent Systems, Voice AI, Guardrails, Evaluation, Observability, Cost Optimization, and a step-by-step framework to crack any AI System Design interview. Everything in one place, explained in simple words, with detailed blogs for every deep dive.**
